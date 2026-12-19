@@ -103,17 +103,17 @@
           <div>
             <span class="progress">
               
-              <span style="background-color: #7355dd; width:59.29%;" class="progress-item"></span>
+              <span style="background-color: #7355dd; width:59.25%;" class="progress-item"></span>
   
-              <span style="background-color: #3178c6; width:17.91%;" class="progress-item"></span>
+              <span style="background-color: #3178c6; width:17.90%;" class="progress-item"></span>
   
-              <span style="background-color: #5B2063; width:7.75%;" class="progress-item"></span>
+              <span style="background-color: #5B2063; width:7.74%;" class="progress-item"></span>
   
               <span style="background-color: #f1e05a; width:4.26%;" class="progress-item"></span>
   
-              <span style="background-color: #3572A5; width:2.98%;" class="progress-item"></span>
+              <span style="background-color: #3572A5; width:3.03%;" class="progress-item"></span>
   
-              <span style="background-color: #e34c26; width:2.91%;" class="progress-item"></span>
+              <span style="background-color: #e34c26; width:2.90%;" class="progress-item"></span>
   
               <span style="background-color: #663399; width:2.37%;" class="progress-item"></span>
   
@@ -129,9 +129,9 @@
   
               <span style="background-color: #dea584; width:0.13%;" class="progress-item"></span>
   
-              <span style="background-color: #f34b7d; width:0.05%;" class="progress-item"></span>
-  
               <span style="background-color: #384d54; width:0.05%;" class="progress-item"></span>
+  
+              <span style="background-color: #f34b7d; width:0.05%;" class="progress-item"></span>
   
               <span style="background-color: #1d365d; width:0.04%;" class="progress-item"></span>
   
@@ -143,11 +143,11 @@
   
               <span style="background-color: #336790; width:0.00%;" class="progress-item"></span>
   
+              <span style="background-color: #a52a22; width:0.00%;" class="progress-item"></span>
+  
               <span style="background-color: #012456; width:0.00%;" class="progress-item"></span>
   
               <span style="background-color: #7e858d; width:0.00%;" class="progress-item"></span>
-  
-              <span style="background-color: #a52a22; width:0.00%;" class="progress-item"></span>
   
               <span style="background-color: #6a40fd; width:0.00%;" class="progress-item"></span>
   
@@ -165,7 +165,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">C#</span>
-              <span class="language-percent">59.29%</span>
+              <span class="language-percent">59.25%</span>
             </li>
   
             <li style="animation-delay: 200ms;">
@@ -173,7 +173,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">TypeScript</span>
-              <span class="language-percent">17.91%</span>
+              <span class="language-percent">17.90%</span>
             </li>
   
             <li style="animation-delay: 300ms;">
@@ -181,7 +181,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">Gherkin</span>
-              <span class="language-percent">7.75%</span>
+              <span class="language-percent">7.74%</span>
             </li>
   
             <li style="animation-delay: 400ms;">
@@ -197,7 +197,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">Python</span>
-              <span class="language-percent">2.98%</span>
+              <span class="language-percent">3.03%</span>
             </li>
   
             <li style="animation-delay: 600ms;">
@@ -205,7 +205,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">HTML</span>
-              <span class="language-percent">2.91%</span>
+              <span class="language-percent">2.90%</span>
             </li>
   
             <li style="animation-delay: 700ms;">
@@ -265,18 +265,18 @@
             </li>
   
             <li style="animation-delay: 1400ms;">
-              <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#f34b7d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-              </svg>
-              <span class="language-name">C++</span>
-              <span class="language-percent">0.05%</span>
-            </li>
-  
-            <li style="animation-delay: 1500ms;">
               <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#384d54;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">Dockerfile</span>
+              <span class="language-percent">0.05%</span>
+            </li>
+  
+            <li style="animation-delay: 1500ms;">
+              <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#f34b7d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+              <span class="language-name">C++</span>
               <span class="language-percent">0.05%</span>
             </li>
   
@@ -321,6 +321,14 @@
             </li>
   
             <li style="animation-delay: 2100ms;">
+              <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#a52a22;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+              </svg>
+              <span class="language-name">Jinja</span>
+              <span class="language-percent">0.00%</span>
+            </li>
+  
+            <li style="animation-delay: 2200ms;">
               <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#012456;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
@@ -328,19 +336,11 @@
               <span class="language-percent">0.00%</span>
             </li>
   
-            <li style="animation-delay: 2200ms;">
+            <li style="animation-delay: 2300ms;">
               <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#7e858d;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">Mako</span>
-              <span class="language-percent">0.00%</span>
-            </li>
-  
-            <li style="animation-delay: 2300ms;">
-              <svg xmlns="http://www.w3.org/2000/svg" class="language-item" style="fill:#a52a22;" viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-              </svg>
-              <span class="language-name">Jinja</span>
               <span class="language-percent">0.00%</span>
             </li>
   
