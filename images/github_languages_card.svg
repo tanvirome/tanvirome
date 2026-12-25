@@ -111,7 +111,7 @@
   
               <span style="background-color: #f1e05a; width:4.26%;" class="progress-item"></span>
   
-              <span style="background-color: #3572A5; width:3.03%;" class="progress-item"></span>
+              <span style="background-color: #3572A5; width:3.04%;" class="progress-item"></span>
   
               <span style="background-color: #e34c26; width:2.90%;" class="progress-item"></span>
   
@@ -197,7 +197,7 @@
                 <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
               </svg>
               <span class="language-name">Python</span>
-              <span class="language-percent">3.03%</span>
+              <span class="language-percent">3.04%</span>
             </li>
   
             <li style="animation-delay: 600ms;">
